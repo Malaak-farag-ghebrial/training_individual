@@ -1,0 +1,346 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:viewportWidth="50"
+    android:viewportHeight="50"
+    android:width="50dp"
+    android:height="50dp">
+    <path
+        android:pathData="M23.5 0L22.5 2L23.5 0Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M26.5 0L27.5 2L26.5 0Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 3L21 3.5L18.5 5L19.5 3Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M29.5 3L32 4.5L30.5 4L29.5 3Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M10.5 10L12 10.5L9.5 12L10.5 10Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M38.5 10L41 11.5L39.5 11L38.5 10Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M17.5 12L16.5 14L15 13.5L17.5 12Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M32.5 12L35 13.5L33.5 14L32.5 12Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M5.5 14L4.5 16L5.5 14Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M44.5 14L45.5 16L44.5 14Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0.5 18L1.5 20L0.5 18Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M49.5 18L48.5 20L49.5 18Z"
+        android:fillColor="#FCFCFC"
+        android:strokeColor="#FCFCFC"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M8.5 20L9 44L15 44L15 29.5L16 29.5L16 43.5L14.5 45Q9.3 46.3 8 43.5L8.5 20Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M41.5 20L42 43.5Q40.8 46.3 35.5 45L34 43.5L34 29.5L35 29.5L35 44L41 44L41.5 20Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M1.5 22L0.5 24L1.5 22Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M48.5 22L49.5 24L48.5 22Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M1.5 25L2 47.5L1 47.5L1.5 25Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 25L31 25.5L19.5 26L19.5 25Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M48.5 25L49 47.5L48 47.5L48.5 25Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M17.5 26L16.5 28L17.5 26Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M32.5 26L33.5 28L32.5 26Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23.5 32Q27.3 31.3 28 33.5L28 43.5L26.5 45Q22.8 45.8 22 43.5L22 33.5L23.5 32ZM23 33L23 44L27 44L27 33L23 33Z"
+        android:fillColor="#FEFEFE"
+        android:strokeColor="#FEFEFE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23.5 7L22.5 9L23.5 7Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M26.5 7L27.5 9L26.5 7Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M13.5 8L12.5 10L13.5 8Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M36.5 8L37.5 10L36.5 8Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M14.5 14L13.5 16L14.5 14Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M35.5 14L36.5 16L35.5 14Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M9.5 18L8.5 20L9.5 18Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M40.5 18L41.5 20L40.5 18Z"
+        android:fillColor="#F9F9F9"
+        android:strokeColor="#F9F9F9"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0 0L22.5 0L26.5 1L27.5 0L50 0L50 17.5L49 18.5L50 22.5L50 24.5L50 49.5L48.5 50L46.5 50L45 49.5L47 47.5L47.5 22L49 22.5Q50.5 18.1 47.5 19L26.5 2L23.5 2L1 19L1.5 23L3 22.5L3 47.5L5 49.5L3.5 50L1.5 50L0 49.5L0 24.5L0 22.5L1 18.5L0 17.5L0 0ZM7 13L6 15L8 14L7 13ZM43 13L44 15L45 15L43 13ZM2 24L1 48L2 48L2 24ZM49 24L48 48L49 48L49 24Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M24.5 5L43 19.5L43 46L33 46L33 29.5L30.5 27L19.5 27L17 29.5L17 46L7 46L7 19.5L11.5 15L24.5 5ZM16 13L15 15L17 14L16 13ZM34 13L35 15L36 15L34 13ZM9 19L8 45L16 45L16 30L15 30L15 44L9 44L9 19ZM42 19L41 44L35 44L35 30L34 30L34 45L42 45L42 19ZM20 25L20 26L31 26L20 25Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M21 31L29 31L29 46L21 46L21 31ZM22 32L22 45L28 45L28 32L22 32Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23 33L27 33L27 44L23 44L23 33Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M22.5 3L21.5 5L22.5 3Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M27.5 3L28.5 5L27.5 3Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23.5 5L22.5 7L23.5 5Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M26.5 5L27.5 7L26.5 5Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M17.5 7L16.5 9L17.5 7Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M32.5 7L33.5 9L32.5 7Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 8L18.5 10L19.5 8Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M30.5 8L31.5 10L30.5 8Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M13.5 10L12.5 12L13.5 10Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M36.5 10L37.5 12L36.5 10Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M14.5 12L13.5 14L14.5 12Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M35.5 12L36.5 14L35.5 12Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M8.5 14L7.5 16L8.5 14Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M41.5 14L42.5 16L41.5 14Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M4.5 17L3.5 19L4.5 17Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M45.5 17L46.5 19L45.5 17Z"
+        android:fillColor="#A1A1A1"
+        android:strokeColor="#A1A1A1"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M20.5 5L20.5 8Q17.5 6.5 20.5 5Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M29.5 5Q32.5 6.5 29.5 8L29.5 5Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M15.5 9Q18.5 10.5 15.5 12L15.5 9Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M34.5 9L34.5 12Q31.5 10.5 34.5 9Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M11.5 12L12 14.5L10.5 16L10 13.5L11.5 12Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M38.5 12L40 13.5L39.5 16L38 14.5L38.5 12Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M6.5 16Q9.5 17.5 6.5 19L6.5 16Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M43.5 16L43.5 19Q40.5 17.5 43.5 16Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M2.5 19L2.5 22Q0.3 22.8 1 20.5L2.5 19Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M47.5 19L49 22L47 21.5L47.5 19Z"
+        android:fillColor="#242424"
+        android:strokeColor="#242424"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M8.5 17L7 19.5L7 46L17 46L17.5 29L18 47L6 47L6 19.5L8.5 17Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M41.5 17L44 19.5L44 47L32 47L32 29.5L33 29.5L33 46L43 46L43 19.5L41.5 17Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M3.5 23L4 47.5L3 47.5L3.5 23Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M46.5 23L47 47.5L46 47.5L46.5 23Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M19.5 27L31 27.5L19.5 28L19.5 27Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M20 30L30 30L30 47L20 47L20 30ZM21 31L21 46L29 46L29 31L21 31Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M5.5 49L45 49.5L5.5 50L5.5 49Z"
+        android:fillColor="#EEEEEE"
+        android:strokeColor="#EEEEEE"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M23.5 3L26.5 3L48 20.5L46 21L46 47.5L44.5 49L5.5 49L4 47.5L4 21.5L2.5 21L5.5 17L23.5 3ZM25 4L8 17L6 19L6 47L18 47L18 30L20 28L31 28L32 30L32 47L44 47L44 19L25 4ZM20 30L20 47L30 47L30 30L20 30Z"
+        android:fillColor="#090909"
+        android:strokeColor="#090909"
+        android:strokeWidth="1" />
+</vector>

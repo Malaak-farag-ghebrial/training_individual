@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "309150354640",
+    "project_id": "training-414a3",
+    "storage_bucket": "training-414a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309150354640:android:1613d1f02c1e8a95c462d5",
+        "android_client_info": {
+          "package_name": "com.example.training_individual"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "309150354640-5ek45uj4833m2q9hoi98ase0mf34kn65.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvZ0HuIA4y3Yajmc6SZ3DMMgasn90xl7Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "309150354640-5ek45uj4833m2q9hoi98ase0mf34kn65.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
