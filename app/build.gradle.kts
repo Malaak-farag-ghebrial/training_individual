@@ -40,6 +40,7 @@ android {
     }
     buildFeatures {
         viewBinding = true
+        dataBinding = true
     }
 }
 
@@ -65,7 +66,8 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)
-    implementation("com.google.firebase:firebase-firestore")
+    implementation(libs.firebase.firestore)
+    implementation(libs.viewmodel)
 //    implementation(libs.firebase.crashlytics)
 //    implementation(libs.firebase.analytics)
     //implementation("com.google.firebase:firebase-auth-ktx")
