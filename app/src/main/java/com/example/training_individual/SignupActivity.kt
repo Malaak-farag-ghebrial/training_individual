@@ -57,6 +57,8 @@ class SignupActivity : AppCompatActivity() {
                         }else{
                             Toast.makeText(this, "signup failed ${task.result}", Toast.LENGTH_SHORT).show()
                         }
+                    }.addOnFailureListener{
+                        Toast.makeText(this, "signup failed ${it.message}", Toast.LENGTH_SHORT).show()
                     }
 
             }
